@@ -75,6 +75,7 @@ function getPosterUrl(movie) {
         : movie.Poster;
 
 }
+
 /* Render Function */
 function renderMovies(movies) {
     moviesGrid.innerHTML = "";

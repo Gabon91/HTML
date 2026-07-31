@@ -29,17 +29,11 @@ h1 {
 
 
 .btn{
-
     text-decoration:none;
-
     padding:14px 28px;
-
     border-radius:8px;
-
     font-weight:bold;
-
     transition:0.3s;
-
     display:inline-block;
 }
 
@@ -50,18 +44,15 @@ h1 {
 }
 
 .primary:hover{
-
     background:#005fd1;
 }
 
 .secondary{
-
     border:2px solid #0077ff;
     color:#0077ff;
 }
 
 .secondary:hover{
-
     background:#0077ff;
     color:white;
 }
@@ -118,7 +109,7 @@ h1 {
     color: #2196F3;
 }
 
-/* ===== Sections general design===== */
+/*  Sections general design */
 #contact {
     min-height: 50vh;
     width: 100%;
@@ -138,7 +129,7 @@ h1 {
     background-color: #a3c4e5;
 }
 
-/* ===== footer style ===== */
+/*  footer style  */
 
 footer {
     text-align: center;
@@ -190,14 +181,7 @@ footer {
 
 }
 
-/* =============================================================
-   Memory Card Game
-   Palette stays in the site's existing blue/navy family
-   (#0077ff, #1a3a5c, #eef2f7, #c8d6e5) with a Pokéball red and
-   a warm gold reserved for the "matched" state, so the game
-   page reads as part of the same site rather than a new skin.
-   ============================================================= */
-
+/* Memory Card Game style */
 :root {
     --game-blue-dark: #005fd1;
     --game-navy: #1a3a5c;
@@ -212,11 +196,7 @@ main.container {
     padding: 40px 24px 60px;
 }
 
-h1 {
-    font-size: 1.6rem;
-}
-
-/* ---------- Stats ---------- */
+/*  Stats  */
 .stats {
     display: flex;
     justify-content: center;
@@ -250,7 +230,7 @@ h1 {
     color: var(--game-navy);
 }
 
-/* ---------- Controls ---------- */
+/* Controls */
 .controls {
     display: flex;
     align-items: center;
@@ -283,7 +263,7 @@ h1 {
     font-size: 0.9rem;
 }
 
-/* ---------- Loading ---------- */
+/* Loading */
 .loading {
     text-align: center;
     color: var(--game-text-dim);
@@ -314,7 +294,7 @@ h1 {
     }
 }
 
-/* ---------- Board & Cards ---------- */
+/* Board & Cards */
 .board {
     display: grid;
     grid-template-columns: repeat(var(--columns, 4), 1fr);
@@ -432,74 +412,47 @@ h1 {
 
 
 .modal{
-
     position:fixed;
-
     inset:0;
-
     background:rgba(0,0,0,.45);
-
     display:flex;
-
     justify-content:center;
-
     align-items:center;
-
     z-index:999;
 }
 
 .modal.hidden{
-
     display:none;
 }
 
 .modal-content{
-
     width:min(420px,90vw);
-
     background:white;
-
     border-radius:20px;
-
     padding:35px;
-
     text-align:center;
-
     box-shadow:0 15px 40px rgba(0,0,0,.2);
-
     animation:popup .35s ease;
 }
 
 .modal-content h2{
-
     color:#1a3a5c;
-
     margin-bottom:20px;
 }
 
 .modal-content p{
-
     margin:10px 0;
-
     font-size:18px;
-
     color:#2c3e50;
 }
 
 @keyframes popup{
-
     from{
-
         transform:scale(.8);
-
         opacity:0;
     }
-
     to{
-
         transform:scale(1);
-
         opacity:1;
     }
-
 }

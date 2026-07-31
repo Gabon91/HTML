@@ -110,12 +110,8 @@ h1 {
     color: #2196F3;
 }
 
-/* ================================================= */
 /* Main Layout */
-/* ================================================= */
-
 .container {
-
     width: min(1400px, 95%);
     margin: 40px auto;
     text-align: center;
@@ -123,271 +119,182 @@ h1 {
 }
 
 .subtitle {
-
     margin-top: 10px;
     margin-bottom: 35px;
     color: #60758a;
     font-size: 1.05rem;
-
 }
 
-/* ================================================= */
 /* Builder Layout */
-/* ================================================= */
-
 .builder-layout {
-
     display: grid;
     grid-template-columns: 350px 1fr;
     gap: 30px;
     align-items: start;
-
 }
 
-/* ================================================= */
 /* Panels */
-/* ================================================= */
-
 .builder-panel,
 .preview-panel {
-
     background: white;
     border-radius: 15px;
     padding: 25px;
     box-shadow: 0 8px 20px rgba(0,0,0,.08);
-
 }
 
 .builder-panel h2,
 .preview-panel h2 {
-
     color: #1a3a5c;
     margin-bottom: 25px;
 
 }
 
-/* ================================================= */
 /* Form */
-/* ================================================= */
-
 .form-group {
-
     display: flex;
     flex-direction: column;
     margin-bottom: 18px;
     text-align: left;
-
 }
 
 .form-group label {
-
     margin-bottom: 8px;
     font-weight: bold;
     color: #2c3e50;
-
 }
 
 .form-group input,
 .form-group select {
-
     padding: 12px;
     border: 1px solid #ccd6e0;
     border-radius: 8px;
     font-size: .95rem;
     transition: .2s;
-
 }
 
 .form-group input:focus,
 .form-group select:focus {
-
     border-color: #0077ff;
     outline: none;
-
 }
 
 input[type="color"] {
-
     padding: 4px;
     height: 45px;
     cursor: pointer;
-
 }
 
-/* ================================================= */
 /* Buttons */
-/* ================================================= */
-
 .buttons {
-
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
     margin-top: 25px;
-
 }
 
 .buttons .btn {
-
     flex: 1;
-
 }
 
-/* ================================================= */
 /* Preview */
-/* ================================================= */
-
 .preview-header {
-
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-bottom: 20px;
-
 }
 
 #elementCounter {
-
     color: #60758a;
     font-weight: bold;
-
 }
 
 #previewArea {
-
     min-height: 650px;
     border: 2px dashed #d9e2ec;
     border-radius: 12px;
     padding: 20px;
     background: #fafcff;
     overflow-wrap: break-word;
-
 }
 
 .empty-message {
-
     color: #9aa9b8;
     margin-top: 120px;
-
 }
 
-/* ================================================= */
 /* Preview Elements */
-/* ================================================= */
-
 .preview-item {
-
     position: relative;
     margin-bottom: 18px;
     padding: 10px;
     transition: .25s;
-
 }
 
 .preview-item:hover {
-
     outline: 2px dashed #0077ff;
     border-radius: 8px;
-
 }
 
-/* ================================================= */
 /* Action Buttons */
-/* ================================================= */
-
 .element-actions {
-
     position: absolute;
     top: 8px;
     right: 8px;
-
     display: flex;
     gap: 8px;
-
 }
 
 .action-btn {
-
     width: 32px;
     height: 32px;
-
     border: none;
     border-radius: 50%;
-
     cursor: pointer;
-
     color: white;
     font-size: .9rem;
-
 }
 
 .edit-btn {
-
     background: #0077ff;
-
 }
 
 .delete-btn {
-
     background: #dc3545;
-
 }
 
-/* ================================================= */
 /* Images */
-/* ================================================= */
-
 .preview-item img {
-
     max-width: 100%;
     border-radius: 8px;
-
 }
 
-/* ================================================= */
 /* Hidden */
-/* ================================================= */
-
 .hidden {
-
     display: none;
-
 }
 
-/* ================================================= */
 /* Responsive */
-/* ================================================= */
 
 @media (max-width:1000px){
-
-.builder-layout{
-
-    grid-template-columns:1fr;
-
-}
-
+    .builder-layout{
+        grid-template-columns:1fr;
+    }
 }
 
 @media (max-width:650px){
+    .preview-header{
+        flex-direction:column;
+        gap:10px;
+    }
 
-.preview-header{
+    .buttons{
+        flex-direction:column;
+    }
 
-    flex-direction:column;
-    gap:10px;
-
-}
-
-.buttons{
-
-    flex-direction:column;
-
-}
-
-.builder-panel,
-.preview-panel{
-
-    padding:18px;
-
-}
+    .builder-panel,
+    .preview-panel{
+        padding:18px;
+    }
 
 }

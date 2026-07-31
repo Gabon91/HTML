@@ -104,7 +104,7 @@ function validateForm() {
     return true;
 }
 
-/*RENDER ELEMENTS*/
+/* RENDER ELEMENTS */
 function render() {
     previewArea.innerHTML = "";
     if (elements.length === 0) {
@@ -142,7 +142,7 @@ function render() {
     updateCounter();
 }
 
-/*Create HTML Elements*/
+/* Create HTML Elements */
 function createHTMLElement(element) {
     let htmlElement;
     switch (element.type) {
@@ -183,14 +183,14 @@ function createHTMLElement(element) {
     return htmlElement;
 }
 
-/*UPDATE COUNTER*/
+/* UPDATE COUNTER */
 function updateCounter() {
     const count = elements.length;
     elementCounter.textContent =
         `${count} Element${count === 1 ? "" : "s"}`;
 }
 
-/*CLEAR SCREEN*/
+/* CLEAR SCREEN */
 function clearScreen() {
     if (!confirm("Clear all elements?")) {
         return;
@@ -199,11 +199,9 @@ function clearScreen() {
     render();
 }
 
-/*DELETE ELEMENT*/
+/* DELETE ELEMENT */
 function deleteElement(id) {
-    const index = elements.findIndex(
-        element => element.id === id
-    );
+    const index = elements.findIndex(element => element.id === id);
     if (index === -1) {
         return;
     }
@@ -212,12 +210,10 @@ function deleteElement(id) {
     render();
 }
 
-/*EDIT ELEMENT*/
+/* EDIT ELEMENT */
 let editingId = null;
 function editElement(id) {
-    const element = elements.find(
-        item => item.id === id
-    );
+    const element = elements.find(item => item.id === id);
     if (!element) {
         return;
     }
@@ -231,28 +227,22 @@ function editElement(id) {
     width.value = element.width;
     alignment.value = element.align;
     toggleImageInput();
-    builderForm.querySelector("button[type='submit']").textContent =
-        "Update Element";
+    builderForm.querySelector("button[type='submit']").textContent ="Update Element";
 }
 
-/*Save local storage*/
+/* Save local storage */
 function saveToStorage() {
-
     localStorage.setItem(
         STORAGE_KEY,
         JSON.stringify(elements)
     );
-
 }
-/*load from local storage*/
+
+/* load from local storage */
 function loadFromStorage() {
-
     const saved = localStorage.getItem(STORAGE_KEY);
-
     if (!saved) {
         return;
     }
-
     elements.push(...JSON.parse(saved));
-
 }
