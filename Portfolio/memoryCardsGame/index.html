@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabi Levi - Memory Cards Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="../index.html" class="navbar-brand">
+            <img src="../images/Gabi.jpg" alt="Gabi Levi">
+            <span>Gabi Levi</span>
+        </a>
+        <ul class="navbar-links">
+            <li><a href="../index.html">ראשי</a></li>
+            <li><a href="../index.html#about">אודות</a></li>
+            <li><a href="../index.html#projects">פרויקטים</a></li>
+            <li><a href="../index.html#contact">צור קשר</a></li>
+        </ul>
+    </nav>
+
+     <main class="container">
+
+        <h1>🧠 Pokémon Card Match</h1>
+
+        <section class="stats">
+
+            <div class="stat">
+                <span>⏱ Time</span>
+                <strong id="timer">00:00</strong>
+            </div>
+
+            <div class="stat">
+                <span>🎯 Moves</span>
+                <strong id="moves">0</strong>
+            </div>
+ 
+            <div class="stat">
+                <span>⭐ Pairs</span>
+                <strong id="pairs">0 / 6</strong>
+            </div>
+
+        </section>
+
+        <section class="controls">
+
+            <label for="difficulty">
+                Difficulty
+            </label>
+
+            <select id="difficulty">
+
+                <option value="6">Easy (6 pairs)</option>
+
+                <option value="8">Medium (8 pairs)</option>
+
+                <option value="10">Hard (10 pairs)</option>
+
+            </select>
+
+            <button id="newGameBtn" class="btn primary">New Game</button>
+
+        </section>
+
+        <div id="loading" class="loading hidden">
+
+            <div class="spinner"></div>
+
+            <p>Loading Pokémon...</p>
+
+        </div>
+
+        <section id="gameBoard" class="board">
+
+        </section>
+
+        <div id="victoryModal" class="modal hidden">
+
+            <div class="modal-content">
+
+                <h2>🎉 Congratulations!</h2>
+
+                <p id="finalMoves"></p>
+
+                <p id="finalTime"></p>
+
+                <button id="playAgainBtn" class="btn primary">
+                    Play Again
+                </button>
+            </div>
+
+        </div>
+
+        <div class="stat">
+
+            <span>🏆 Best Score</span>
+
+            <strong id="bestScore">-</strong>
+
+        </div>
+
+    </main>
+
+<script src="script.js"></script>
+    <footer>
+        <p>כל הזכויות שמורות © 2026 Gabi Levi</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabi Levi - Screen Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar" dir="rtl">
+
+        <a href="../index.html" class="navbar-brand">
+            <img src="../images/Gabi.jpg" alt="Gabi Levi">
+            <span>Gabi Levi</span>
+        </a>
+        <ul class="navbar-links">
+            <li><a href="../index.html">ראשי</a></li>
+            <li><a href="../index.html#about">אודות</a></li>
+            <li><a href="../index.html#projects">פרויקטים</a></li>
+            <li><a href="../index.html#contact">צור קשר</a></li>
+        </ul>
+    </nav>
+
+
+    <main class="container">
+        <h1>Screen Builder</h1>
+        <p class="subtitle">
+            Create your own page dynamically using JavaScript.
+        </p>
+        <section class="builder-layout">
+            <!-- ========================= -->
+            <!-- Left Panel -->
+            <!-- ========================= -->
+            <aside class="builder-panel">
+                <h2>Builder Panel</h2>
+                <form id="builderForm">
+                    <!-- Element Type -->
+                    <div class="form-group">
+                        <label for="elementType">Element Type</label>
+
+                        <select id="elementType">
+                            <option value="heading">Heading</option>
+                            <option value="paragraph">Paragraph</option>
+                            <option value="button">Button</option>
+                            <option value="textbox">Textbox</option>
+                            <option value="image">Image</option>
+                        </select>
+                    </div>
+                    <!-- Content -->
+                    <div class="form-group">
+                        <label for="content">Content</label>
+
+                        <input
+                            type="text"
+                            id="content"
+                            placeholder="Enter text">
+                    </div>
+                    <!-- Image URL -->
+                    <div
+                        class="form-group hidden"
+                        id="imageUrlGroup">
+                        <label for="imageUrl">
+                            Image URL
+                        </label>
+                        <input
+                            type="text"
+                            id="imageUrl"
+                            placeholder="https://...">
+                    </div>
+                    <!-- Text Color -->
+                    <div class="form-group">
+                        <label for="textColor">Text Color</label>
+
+                        <input
+                            type="color"
+                            id="textColor"
+                            value="#000000">
+                    </div>
+                    <!-- Background Color -->
+                    <div class="form-group">
+                        <label for="backgroundColor">Background Color</label>
+                        <input
+                            type="color"
+                            id="backgroundColor"
+                            value="#ffffff">
+                    </div>
+
+                    <!-- Font Size -->
+                    <div class="form-group">
+                        <label for="fontSize">Font Size</label>
+
+                        <select id="fontSize">
+                            <option value="16px">16px</option>
+                            <option value="20px">20px</option>
+                            <option value="24px">24px</option>
+                            <option value="28px">28px</option>
+                            <option value="32px">32px</option>
+                        </select>
+                    </div>
+                    <!-- Width -->
+                    <div class="form-group">
+                        <label for="width">Width</label>
+
+                        <select id="width">
+                            <option value="25%">25%</option>
+                            <option value="50%">50%</option>
+                            <option value="75%">75%</option>
+                            <option value="100%">100%</option>
+                        </select>
+                    </div>
+
+                    <!-- Alignment -->
+                    <div class="form-group">
+                        <label for="alignment">Alignment</label>
+
+                        <select id="alignment">
+                            <option value="left">Left</option>
+                            <option value="center">Center</option>
+                            <option value="right">Right</option>
+                        </select>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="buttons">
+                        <button
+                            type="submit"
+                            class="btn primary">Add Element</button>
+                        <button
+                            type="button"
+                            id="clearScreenBtn"
+                            class="btn secondary">
+                            Clear Screen
+                        </button>
+                    </div>
+                </form>
+
+            </aside>
+            <!-- ========================= -->
+            <!-- Preview -->
+            <!-- ========================= -->
+            <section class="preview-panel">
+                <div class="preview-header">
+                    <h2>Preview</h2>
+                    <span id="elementCounter">
+                        0 Elements
+                    </span>
+                </div>
+
+                <div id="previewArea">
+                    <p class="empty-message">
+                        No elements added yet.
+                    </p>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>© 2026 Gabi Levi | JavaScript Final Project</footer>
+    <script src="script.js"></script>
+</body>
+</html>
